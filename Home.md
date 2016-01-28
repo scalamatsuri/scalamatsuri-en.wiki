@@ -20,7 +20,7 @@ For example,
 
 ### 2016-01-29
 
-- Yoshiteru Takeshita ([@takezoux2](https://twitter.com/takezoux2)) is organizing a get-together at a local izakaya named [Tsukada Noujou Shimbashi Karasumori](http://tabelog.com/en/tokyo/A1301/A130103/13119015/dtlphotolst/) [塚田農場 新橋烏森口店](http://www.tsukadanojo.jp/shop/0048/), inviting speakers and their +1s.
+- At 20:30, Yoshiteru Takeshita ([@takezoux2](https://twitter.com/takezoux2)) is organizing a get-together at a local izakaya named [Tsukada Noujou Shimbashi Karasumori](http://tabelog.com/en/tokyo/A1301/A130103/13119015/dtlphotolst/) [塚田農場 新橋烏森口店](http://www.tsukadanojo.jp/shop/0048/), inviting speakers and their +1s.
 
 ### 2016-01-30
 

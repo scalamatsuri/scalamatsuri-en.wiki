@@ -16,3 +16,16 @@ For example,
   - Who's coming: @ktosopl (with wife), [@mdymczyk](https://twitter.com/mdymczyk), and Christopher Hunt ([@huntchr](https://twitter.com/huntchr)) and [still 3 spots available (!)).
   - We have two rooms booked (3 and 4 beds) booked at [Prince Hirafutei](http://hirafutei.info/en/), we'd split costs evenly (estimate in JPY: (164,052 + 130,032) / 7 = 42.012 JPY). If I don't find more people I'll have to cancel the second room.
   - It's a really awesome chance to spend time with fellow Scala/Akka/Play/ConductR enthusiasts, talk about programming, culture and skiing/snowboarding together. Let me know via twitter or email (ktoso@typesafe.com) if you'd like to join us, and I'll send more details.
+
+
+### 2016-01-29
+
+
+### 2016-01-30
+
+
+### 2016-01-31
+
+
+### 2016-02-01
+

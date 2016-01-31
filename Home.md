@@ -29,6 +29,6 @@ For example,
 
 - Sushi at Tukiji fish market at 20:00!! (Max: 30)
   - Address: Sushizanmai Honjin 4-4-3 Tsukiji, Chuo, Tokyo 104-0045 (すしざんまい 本陣 〒104-0045  東京都中央区築地4-4-3) 
-  - Christopher, Konrad, Jonas, Alex, Bill + 1, Tomer, Debasish, Kenji, Eugene, Oe-san, Aoyama-san, Takeshita-san, Ohmura-san, blast-hardcheese + 2, Kinoko-san, Daiksy-san, Umezawa-san
+  - Christopher, Konrad, Jonas, Alex, Bill + 1, Tomer, Debasish, Kenji, Eugene, Oe-san, Aoyama-san, Takeshita-san, Ohmura-san, blast-hardcheese + 2, Kinoko-san, Daiksy-san, Umezawa-san, Agata-san
 
 ### 2016-02-01

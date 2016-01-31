@@ -27,7 +27,7 @@ For example,
 
 ### 2016-01-31
 
-- Sushi at Tukiji fish market at 20:00!! (Max: 30)
+- Sushi at Tukiji fish market at 20:00!! (Max: 30) reserved as Oe(Taisuke)
   - Address: Sushizanmai Honjin 4-4-3 Tsukiji, Chuo, Tokyo 104-0045 (すしざんまい 本陣 〒104-0045  東京都中央区築地4-4-3) 
   - gakuzzzz-san, Christopher, Konrad, Jonas, Alex, Bill + 1, Tomer, Debasish, Kenji +2, Eugene, Oe-san, Aoyama-san, Takeshita-san, Ohmura-san +1 , blast-hardcheese + 2, Kinoko-san, Daiksy-san, Umezawa-san, Agata-san, tototoshi-san, okapie-san, Chris Birchall
 

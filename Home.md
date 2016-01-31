@@ -27,5 +27,7 @@ For example,
 
 ### 2016-01-31
 
+- Sushi! (Max: 30)
+  - Konrad, Jonas, Alex, Bill + 1, Tomer, Debasish, Kenji, Eugene, Oe-san, Aoyama-san, Takeshita-san, Ohmura-san, blast-hardcheese + 2, Kinoko-san, Daiksy-san
 
 ### 2016-02-01
